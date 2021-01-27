@@ -2,8 +2,11 @@
 alt="Repota Logo" width="200" height="200"/>
 </p>
 
-##### John Shields - G00348436
-The Wiki for `Repota`.
+# Repota
+Repota is designed for automobile technicians to fill out service reports for auto dealerships and rental companies. 
+The reports are done in a step by step process. 
+Technicians can not only create their reports they can view, edit, delete and export them to a PDF. 
+I believe this app is a necessity for technicians for their day-to-day work.
 
 ***
 
@@ -50,20 +53,24 @@ $ git clone https://github.com/johnshields/AP-MD-FYP.git
 $ cd repota/repotaApp
 $ ionic serve
 ```
+* http://localhost:8100/tabs/home
 ***
 
 <h3><u>Horton Backend</u></h3>
 
-###### `Note` this is only for local use. Horton should already be running on an AWS Server.
+###### `Note` this is only for local use. Horton should already be running on an `AWS Server`.
 ###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
+
+###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/AP-MD-FYP/blob/main/database/repotaAppDB.sql).
+###### Once the database has been created be sure to go into horton and update the `function` below with your MySQL `username` and `password`.
+![Go & MySQL](https://i.ibb.co/Tqmn3Bb/go-mysql.png)
+
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd horton
 $ go build && go run main.go
 ```
-###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/AP-MD-FYP/blob/main/database/repotaAppDB.sql).
-###### Once the database has been created be sure to update the `function` below.
-![Go & MySQL](https://i.ibb.co/0C7ZxCc/go-mysql.png)
+
 ***
 
 ###### END OF HOME
