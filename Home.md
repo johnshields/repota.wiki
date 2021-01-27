@@ -8,8 +8,6 @@ The reports are done in a step by step process.
 Technicians can not only create their reports they can view, edit, delete and export them to a PDF. 
 I believe this app is a necessity for technicians for their day-to-day work.
 
-***
-
 # Development Environment 
 <h3><u>Frameworks and Languages</u></h3>
 
