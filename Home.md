@@ -47,7 +47,7 @@ $ ionic serve
 
 ### Horton Backend
 ###### Note this is only for local use Horton should already be running on an AWS Server.
-###### Please contact me directly at [johndshields14@gmail.com]() if there are any issues.
+###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd horton
