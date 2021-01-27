@@ -8,43 +8,52 @@ The Wiki for `Repota`.
 ***
 
 ## Development Environment 
-#### Frameworks and Languages
-##### The App
+<h3><u>Frameworks and Languages</u></h3>
+
 * Repota App
-    * [Angular - 11.0.4](https://angular.io/guide/setup-local)
-    * [Ionic](https://ionicframework.com/docs/angular/overview)
+    * [Angular CLI - 11.0.4](https://angular.io/guide/setup-local)
+    * [Ionic CLI -  6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * Horton Backend
     * [Golang - 1.15.3](https://golang.org/dl/)
 * Database
     * [MySQL - 8.0](https://www.mysql.com/downloads/)
 
-#### Tools    
-* OS Name: Microsoft Windows 10
-* [WebStorm IDE](https://www.jetbrains.com/webstorm/) <!-- UPDATE VERSION NUM -->
-* [GoLand IDE](https://www.jetbrains.com/go/promo/?gclid=CjwKCAiAu8SABhAxEiwAsodSZPUIwFJVbbcGHHmHziVnMvNi1GfDlD53XpDVg1eFatplVa-yjxyeYxoCaZUQAvD_BwE) <!-- UPDATE VERSION NUM -->
+<h3><u>Tools</u></h3>
+
+* OS Name: [Microsoft Windows 10](https://g.co/kgs/bno4hd)
+* JetBrains:
+   * [WebStorm IDE - 2020.3](https://www.jetbrains.com/webstorm/download/) 
+   * [GoLand IDE - 2020.3](https://www.jetbrains.com/go/download/)
+   * [DataGrip IDE - 2020.3](https://www.jetbrains.com/datagrip/download/)
 
 ***
 
 # Run the Project
-### Requirements
+<h3><u>Requirements</u></h3>
+
 * [Git](https://git-scm.com/downloads)
 * [Angular - 11.0.4](https://angular.io/guide/setup-local)
 * [Golang - 1.15.3](https://golang.org/dl/)
 
-### Clone the Project
+<h3><u>Clone the Project</u></h3>
+
 #### Open a directory of your choice in Command-Line and enter:
 ```cmd
 $ git clone https://github.com/johnshields/AP-MD-FYP.git
  ```
 ***
-### Repota App
+
+<h3><u>Repota App</u></h3>
+
 #### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd repota/repotaApp
 $ ionic serve
 ```
 ***
-### Horton Backend
+
+<h3><u>Horton Backend</u></h3>
+
 ###### `Note` this is only for local use. Horton should already be running on an AWS Server.
 ###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
 ### Open the repository directory in Command-Line and enter:
