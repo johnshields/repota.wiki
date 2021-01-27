@@ -7,7 +7,7 @@ Repota is designed for automobile technicians to fill out service reports for au
 The reports are done in a step by step process. 
 Technicians can not only create their reports they can view, edit, delete and export them to a PDF. 
 I believe this app is a necessity for technicians for their day-to-day work.
-
+#
 # Development Environment 
 <h3><u>Frameworks and Languages</u></h3>
 
@@ -27,7 +27,7 @@ I believe this app is a necessity for technicians for their day-to-day work.
    * [GoLand IDE - 2020.3](https://www.jetbrains.com/go/download/)
    * [DataGrip IDE - 2020.3](https://www.jetbrains.com/datagrip/download/)
 
-***
+#
 
 # Run the Project
 <h3><u>Requirements</u></h3>
