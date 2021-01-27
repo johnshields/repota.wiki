@@ -32,13 +32,13 @@ The Wiki for `Repota`.
 * [Golang - 1.15.3](https://golang.org/dl/)
 
 ### Clone the Project
-### Open a directory of your choice in Command-Line and enter:
+#### Open a directory of your choice in Command-Line and enter:
 ```cmd
 $ git clone https://github.com/johnshields/AP-MD-FYP.git
  ```
 
 ### Repota App
-### Open the repository directory in Command-Line and enter:
+#### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd repota/repotaApp
 $ ionic serve
