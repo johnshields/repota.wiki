@@ -7,7 +7,7 @@ The Wiki for `Repota`.
 
 ***
 
-## Development Environment 
+# Development Environment 
 <h3><u>Frameworks and Languages</u></h3>
 
 * Repota App
