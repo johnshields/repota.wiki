@@ -3,8 +3,7 @@ alt="Repota Logo" width="200" height="200"/>
 </p>
 
 ##### John Shields - G00348436
-The Wiki for my `Final Year Project`. <br>
-The Project is an `Application` titled `Repota`.
+The Wiki for `Repota`.
 
 ***
 
@@ -46,7 +45,7 @@ $ ionic serve
 ```
 
 ### Horton Backend
-###### Note this is only for local use Horton should already be running on an AWS Server.
+###### `Note` this is only for local use. Horton should already be running on an AWS Server.
 ###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
 ### Open the repository directory in Command-Line and enter:
 ```bash
@@ -54,7 +53,7 @@ $ cd horton
 $ go build && go run main.go
 ```
 ***
-###### Note to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/AP-MD-FYP/blob/main/database/repotaAppDB.sql).
+###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/AP-MD-FYP/blob/main/database/repotaAppDB.sql).
 ###### Once the database has been created be sure to update the `function` below.
 ![Go & MySQL](https://i.ibb.co/0C7ZxCc/go-mysql.png)
 ***
