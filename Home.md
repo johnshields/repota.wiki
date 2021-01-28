@@ -13,8 +13,8 @@ I believe this app is a necessity for technicians for their day-to-day work.
 <h3><u>Frameworks and Languages</u></h3>
 
 * Repota App
-    * [Angular CLI - 11.0.4](https://angular.io/guide/setup-local)
-    * [Ionic CLI -  6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
+    * [Angular - 11.0.4](https://angular.io/guide/setup-local)
+    * [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * Horton Backend
     * [Golang - 1.15.3](https://golang.org/dl/)
 * Database
@@ -36,6 +36,7 @@ I believe this app is a necessity for technicians for their day-to-day work.
 
 * [Git](https://git-scm.com/downloads)
 * [Angular - 11.0.4](https://angular.io/guide/setup-local)
+* [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * [Golang - 1.15.3](https://golang.org/dl/)
 
 <h3><u>Clone the Project</u></h3>
