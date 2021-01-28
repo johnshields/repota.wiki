@@ -22,7 +22,8 @@ I believe this app is a necessity for technicians for their day-to-day work.
 
 <h3><u>Tools</u></h3>
 
-* OS Name: [Microsoft Windows 10](https://g.co/kgs/bno4hd)
+* OS Name: 
+   * [Microsoft Windows 10](https://g.co/kgs/bno4hd)
 * JetBrains:
    * [WebStorm IDE - 2020.3](https://www.jetbrains.com/webstorm/download/) 
    * [GoLand IDE - 2020.3](https://www.jetbrains.com/go/download/)
