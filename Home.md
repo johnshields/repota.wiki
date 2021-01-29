@@ -62,7 +62,7 @@ $ ionic serve
 ###### `Note` this is only for local use. Horton should already be running on an `AWS Server`.
 ###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
 
-###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/AP-MD-FYP/blob/main/database/repotaAppDB.sql).
+###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql).
 ###### Once the database has been created be sure to go into horton and update the `function` below with your MySQL `username` and `password`.
 ![Go & MySQL](https://i.ibb.co/Tqmn3Bb/go-mysql.png)
 
