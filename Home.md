@@ -43,7 +43,7 @@ I believe this app is a necessity for technicians for their day-to-day work.
 
 #### Open a directory of your choice in Command-Line and enter:
 ```cmd
-$ git clone https://github.com/johnshields/AP-MD-FYP.git
+$ git clone https://github.com/johnshields/Repota-App.git
  ```
 ***
 
