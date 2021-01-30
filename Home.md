@@ -28,6 +28,8 @@ This app is a necessity for technicians for their day-to-day work.
    * [WebStorm IDE - 2020.3](https://www.jetbrains.com/webstorm/download/) 
    * [GoLand IDE - 2020.3](https://www.jetbrains.com/go/download/)
    * [DataGrip IDE - 2020.3](https://www.jetbrains.com/datagrip/download/)
+* Postman
+  * [Postman v8.0](https://www.postman.com/)
 
 ***
 
