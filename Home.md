@@ -57,7 +57,8 @@ $ cd repota/repotaApp
 $ npm start
 
 ```
-* This command opens a window for the app.
+* This command opens a window for the App.
+* In the window press `CTRL+SHIFT+R` to load the App.
 ***
 
 <h3><u>Horton Backend</u></h3>
