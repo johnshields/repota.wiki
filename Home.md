@@ -51,12 +51,13 @@ $ git clone https://github.com/johnshields/Repota-App.git
 
 <h3><u>Repota App</u></h3>
 
-#### Open the repository directory in Command-Line and enter:
+### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd repota/repotaApp
-$ ionic serve
+$ npm start
+
 ```
-* http://localhost:8100/tabs/home
+* This command opens a window for the app.
 ***
 
 <h3><u>Horton Backend</u></h3>
