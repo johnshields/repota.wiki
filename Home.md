@@ -4,7 +4,7 @@ alt="Repota Logo" width="200" height="200"/>
 
 # Repota
 Repota is designed for automobile technicians to fill out service reports for auto dealerships and rental companies. 
-The reports are done in a step by step process. 
+The reports are done in a step-by-step process. 
 Technicians can not only create their reports they can view, edit, delete and export them to a PDF. 
 This app is a necessity for technicians for their day-to-day work.
 
@@ -54,20 +54,14 @@ $ git clone https://github.com/johnshields/Repota-App.git
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd repota/repotaApp
-$ npm start
+$ npm install @angular/cli
+$ ng serve --open
 
 ```
-* This command opens a window for the App.
-* In the window press `CTRL+SHIFT+R` to load the App.
+* http://localhost:4200/tabs/account
 ***
 
 <h3><u>Horton Backend</u></h3>
-
-###### `Note` this is only for local use. Horton should already be running on an `AWS Server`.
-###### Please contact me directly at `johndshields14@gmail.com` if there are any issues.
-
-###### `Note` to run locally you will have to create the Database in MySQL using the [Database Script](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql).
-###### Once the database has been created be sure to update the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your MySQL `username` and `password`.
 
 ### Open the repository directory in Command-Line and enter:
 ```bash
