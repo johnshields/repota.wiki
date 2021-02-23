@@ -55,7 +55,7 @@ $ git clone https://github.com/johnshields/Repota-App.git
 ```bash
 $ cd repota/repotaApp
 $ npm install @angular/cli
-$ ng serve --open
+$ ionic serve
 
 ```
 * http://localhost:4200/tabs/account
