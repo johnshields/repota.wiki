@@ -64,9 +64,9 @@ $ ionic serve -lab
 
 <h3><u>Horton Backend</u></h3>
 
-1. Create the [Database](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql) in a MySQL Console.
-2. Edit the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your MySQL details.
-3. Edit the [db_connection.go](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/db_connection.go) as below.
+* Create the [Database](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql) in a MySQL Console.
+* Edit the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your MySQL details.
+* Edit the [db_connection.go](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/db_connection.go) as below.
 ```go
 db, err = sql.Open("mysql", fmt.Sprintf("%s:%s@tcp(127.0.0.1:3306)/%s", username, password, dbName))
 ```
