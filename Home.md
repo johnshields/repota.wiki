@@ -18,7 +18,7 @@ This app is a necessity for technicians for their day-to-day work.
 * Horton Backend
     * [Golang - 1.15.3](https://golang.org/dl/)
 * Database
-    * [MySQL - 8.0](https://www.mysql.com/downloads/)
+    * [MySQL - 8.0](https://dev.mysql.com/downloads/shell/)
 
 <h3><u>Tools</u></h3>
 
@@ -40,6 +40,7 @@ This app is a necessity for technicians for their day-to-day work.
 * [Angular - 11.0.4](https://angular.io/guide/setup-local)
 * [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * [Golang - 1.15.3](https://golang.org/dl/)
+* [MySQL](https://dev.mysql.com/downloads/shell/)
 
 <h3><u>Clone the Project</u></h3>
 
@@ -55,20 +56,26 @@ $ git clone https://github.com/johnshields/Repota-App.git
 ```bash
 $ cd repota/repotaApp
 $ npm install @angular/cli
-$ ionic serve
-
+$ ionic serve -lab
 ```
-* http://localhost:4200/tabs/account
+* Lab: http://localhost:8200
+* Local: http://localhost:8100
 ***
 
 <h3><u>Horton Backend</u></h3>
 
+1. Create the [Database](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql) in a MySQL Console.
+2. Edit the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your details.
+3. Edit the [db_connection.go](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/db_connection.go) as below.
+```go
+db, err = sql.Open("mysql", fmt.Sprintf("%s:%s@tcp(127.0.0.1:3306)/%s", username, password, dbName))
+```
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd horton
 $ go build && go run main.go
 ```
-
+* http://localhost:8080/api/v1
 ***
 
 ###### END OF HOME
