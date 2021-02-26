@@ -58,8 +58,8 @@ $ cd repota/repotaApp
 $ npm install @angular/cli
 $ ionic serve -lab
 ```
-* Lab: http://localhost:8200
-* Local: http://localhost:8100
+* Mobile Phone Lab: http://localhost:8200
+* Localhost: http://localhost:8100
 ***
 
 <h3><u>Horton Backend</u></h3>
