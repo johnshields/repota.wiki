@@ -30,6 +30,8 @@ This app is a necessity for technicians for their day-to-day work.
    * [DataGrip IDE - 2020.3](https://www.jetbrains.com/datagrip/download/)
 * Postman
   * [Postman v8.0](https://www.postman.com/)
+* Docker
+  * [Docker Desktop](https://www.docker.com/get-started)
 
 ***
 
