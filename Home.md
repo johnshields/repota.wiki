@@ -35,7 +35,7 @@ This app is a necessity for technicians for their day-to-day work.
 
 ***
 
-# Run the Project
+# Run the Project `Locally`
 <h3><u>Requirements</u></h3>
 
 * [Git](https://git-scm.com/downloads)
@@ -68,10 +68,7 @@ $ ionic serve -lab
 
 * Create the [Database](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql) in a MySQL Console.
 * Edit the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your MySQL details.
-* Edit the [db_connection.go](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/db_connection.go) as below.
-```go
-db, err = sql.Open("mysql", fmt.Sprintf("%s:%s@tcp(127.0.0.1:3306)/%s", username, password, dbName))
-```
+
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd horton
