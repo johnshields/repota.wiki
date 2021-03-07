@@ -72,6 +72,7 @@ $ ionic serve -lab
 ### Open the repository directory in Command-Line and enter:
 ```bash
 $ cd horton
+$ go mod download
 $ go build && go run main.go
 ```
 * http://localhost:8080/api/v1
