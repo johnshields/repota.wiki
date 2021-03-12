@@ -17,6 +17,8 @@ This app is a necessity for technicians for their day-to-day work.
     * [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * Horton Backend
     * [Golang - 1.15.3](https://golang.org/dl/)
+* Open API
+    * [Swagger Editor](https://editor.swagger.io/)
 * Database
     * [MySQL - 8.0](https://dev.mysql.com/downloads/shell/)
 
