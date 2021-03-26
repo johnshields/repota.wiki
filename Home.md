@@ -63,6 +63,8 @@ $ git clone https://github.com/johnshields/Repota-App.git
 ```bash
 $ cd repota/repotaApp
 $ npm install @angular/cli
+$ npm install
+$ npm run build
 $ ionic serve -lab
 ```
 * Mobile Phone Lab: http://localhost:8200
