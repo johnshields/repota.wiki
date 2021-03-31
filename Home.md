@@ -44,6 +44,7 @@ This app is a necessity for technicians for their day-to-day work.
 <h3><u>Requirements</u></h3>
 
 * [Git](https://git-scm.com/downloads)
+* [NPM](https://www.npmjs.com/get-npm)
 * [Angular - 11.0.4](https://angular.io/guide/setup-local)
 * [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * [Golang - 1.15.3](https://golang.org/dl/)
