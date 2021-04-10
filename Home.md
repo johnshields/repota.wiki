@@ -66,9 +66,8 @@ $ cd repota/repotaApp
 $ npm install @angular/cli
 $ npm install
 $ npm run build
-$ ionic serve -lab
+$ ionic serve 
 ```
-* Mobile Phone Lab: http://localhost:8200
 * Localhost: http://localhost:8100
 ***
 
