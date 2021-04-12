@@ -23,7 +23,7 @@ Once the app is loaded, you will be at the `Account Page`.
 Click on `REGISTER` to create an account for yourself. You will be navigated to the `Register Page`.
 
 # Register
-Fill out the `Registerstation Form`.
+Fill out the `Registration Form`.
 
 * Username requires to be a least `Eight Characters` long.
 * Full Name is required to be your `First` and `Last Name`.
@@ -65,7 +65,7 @@ Here is where all your Reports will be stored.
 Click `OPEN` to view the full Report on the `Display Page`.
 
 # Display
-Here you can review the Report and make sure the information is correct or incomplete. If it is not, click on `EDIT`.
+Here you can review the Report and make sure the information is correct. If it is not or it is incomplete, click on `EDIT`.
 
 ![display](https://user-images.githubusercontent.com/26766163/114431468-6cb42d80-9bb7-11eb-8e2d-7e743acc7e9b.png)
 
@@ -74,7 +74,7 @@ Update/Complete the Report and click `EDIT`.
 
 ![edit](https://user-images.githubusercontent.com/26766163/114431748-c0bf1200-9bb7-11eb-8838-edc4fc68a0be.png)
 
-Once you click `EDIT`, you will be navigated to the `History Page` again.
+Once you click `EDIT`, you will be navigated back to the `History Page` again.
 
 # Export
 If you wish to have a PDF of your Report. From the History Page, open the Report and then click `PDF`. 
@@ -86,14 +86,14 @@ This will navigate you to the `Export Page` where the Report will be presented i
 Click `EXPORT PDF` and save the Report PDF.
 
 # Delete
-If you no longer require the Report you can delete it at the `Display Page`.
+If you no longer require the Report, you can delete it at the `Display Page`.
 
 ![delete](https://user-images.githubusercontent.com/26766163/114432489-aa658600-9bb8-11eb-9644-9bfe4dc279a9.png)
 
 Click `DELETE` and confirm it by clicking `OK` on the `pop up box`.
 
 # Logout
-When all your work is done or it is the weekend and you do not want to wait for your Cookie to expire to be logged out.
+When all your work is done or it is the weekend, and you do not want to wait for your Cookie to expire to be logged out.
 
 Open the `Hamburger Menu` and click `Logout`. This will expire your Cookie after `one second` and navigate you back to the `Account Page`.
 
@@ -103,7 +103,7 @@ Open the `Hamburger Menu` and click `Logout`. This will expire your Cookie after
 
 # Contact 
 
-If you have any questions please feel free to contact the developer @ `johndshields14@gmail.com`
+If you have any questions, please feel free to contact the developer @ `johndshields14@gmail.com`
 
 If you find any `bugs` or `problems` create a new `issue` @ [Repota-App Issues](https://github.com/johnshields/Repota-App/issues)
 
