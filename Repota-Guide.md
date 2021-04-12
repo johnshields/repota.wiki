@@ -90,6 +90,8 @@ Open the `Hamburger Menu` and click `Logout`. This will expire your Cookie after
 
 If you have any questions please feel free to contact the developer @ `johndshields14@gmail.com`
 
+If you find any `bugs` or `problems` create a new `issue` @ [Repota-App Issues](https://github.com/johnshields/Repota-App/issues)
+
 ###### END OF GUIDE
 
  
