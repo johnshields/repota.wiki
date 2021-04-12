@@ -39,7 +39,7 @@ This app is a necessity for technicians for their day-to-day work.
 
 # Run the Project `Locally`
 
-* All changes (besides MySQL details and the database) have been made for anyone to run locally.
+* All changes (besides MySQL details, the database, and 3rd Party API config files) have been made for anyone to run locally.
 
 <h3><u>Requirements</u></h3>
 
