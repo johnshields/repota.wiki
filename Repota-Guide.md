@@ -2,14 +2,27 @@
 
 Click this link [www.repota-service.com](https://www.repota-service.com/) to be guided to Repota.
 
+* [Welcome](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#welcome)
+* [Register](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#register)
+* [Login](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#login)
+* [Home](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#home)
+* [Create](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#create)
+* [History](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#history)
+* [Display](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#display)
+* [Edit](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#edit)
+* [Export](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#export)
+* [Delete](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#delete)
+* [Logout](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#logout)
+* [Contact](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#contact)
+
 # Welcome
-Once the app is loaded, you will be at the `Account Page`. <br>
+Once the app is loaded, you will be at the `Account Page`.
 
 ![welcome](https://user-images.githubusercontent.com/26766163/114426707-3de78880-9bb2-11eb-8707-f609095d6a37.png)
 
 Click on `REGISTER` to create an account for yourself. You will be navigated to the `Register Page`.
 
-# Create an Account
+# Register
 Fill out the `Registerstation Form`.
 
 * Username requires to be a least `Eight Characters` long.
@@ -73,7 +86,7 @@ This will navigate you to the `Export Page` where the Report will be presented i
 Click `EXPORT PDF` and save the Report PDF.
 
 # Delete
-If you no longer require the Report you can delete it at the `Display Page`
+If you no longer require the Report you can delete it at the `Display Page`.
 
 ![delete](https://user-images.githubusercontent.com/26766163/114432489-aa658600-9bb8-11eb-9644-9bfe4dc279a9.png)
 
