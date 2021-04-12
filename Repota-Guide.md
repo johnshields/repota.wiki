@@ -2,18 +2,18 @@
 
 Click this link [www.repota-service.com](https://www.repota-service.com/) to be guided to Repota.
 
-* [Welcome](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#welcome)
-* [Register](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#register)
-* [Login](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#login)
-* [Home](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#home)
-* [Create](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#create)
-* [History](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#history)
-* [Display](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#display)
-* [Edit](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#edit)
-* [Export](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#export)
-* [Delete](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#delete)
-* [Logout](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#logout)
-* [Contact](https://github.com/johnshields/Repota-App/wiki/Repota-Guide/_edit#contact)
+* [Welcome](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#welcome)
+* [Register](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#register)
+* [Login](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#login)
+* [Home](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#home)
+* [Create](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#create)
+* [History](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#history)
+* [Display](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#display)
+* [Edit](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#edit)
+* [Export](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#export)
+* [Delete](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#delete)
+* [Logout](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#logout)
+* [Contact](https://github.com/johnshields/Repota-App/wiki/Repota-Guide#contact)
 
 # Welcome
 Once the app is loaded, you will be at the `Account Page`.
