@@ -72,7 +72,7 @@ Here you can review the Report and make sure the information is correct. If it i
 # Edit
 Update/Complete the Report and click `EDIT`.
 
-![edit](https://user-images.githubusercontent.com/26766163/114431748-c0bf1200-9bb7-11eb-8838-edc4fc68a0be.png)
+![edit](https://user-images.githubusercontent.com/26766163/114612442-0c49ec80-9c9a-11eb-8036-1097d75f47da.png)
 
 Once you click `EDIT`, you will be navigated back to the `History Page` again.
 
