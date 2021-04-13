@@ -18,7 +18,7 @@ Click this link [www.repota-service.com](https://www.repota-service.com/) to be 
 # Welcome
 Once the app is loaded, you will be at the `Account Page`.
 
-![welcome](https://user-images.githubusercontent.com/26766163/114426707-3de78880-9bb2-11eb-8707-f609095d6a37.png)
+![welcome](https://user-images.githubusercontent.com/26766163/114611425-f1c34380-9c98-11eb-9771-d4de12b22d44.png)
 
 Click on `REGISTER` to create an account for yourself. You will be navigated to the `Register Page`.
 
@@ -30,14 +30,14 @@ Fill out the `Registration Form`.
   - Full Name is required, as this will be displayed on the `Reports` you create.
 * Passwords need at least `Eight Characters`. One `Uppercase` and `Lowercase` letter. One `Number` and a `Special Character`. e.g., `@ ? ! $ _ - *`
  
-![register](https://user-images.githubusercontent.com/26766163/114427048-9a4aa800-9bb2-11eb-8d11-af416bb21541.png)
+![register](https://user-images.githubusercontent.com/26766163/114611479-00a9f600-9c99-11eb-9f7b-51ed38cac7d9.png)
 
 When you click `REGISTER`, your account will be created, and you will be navigated to the `Login Page`.
 
 # Login
 Fill out the `Login Form` with the account you just created. 
 
-![login](https://user-images.githubusercontent.com/26766163/114429153-f282a980-9bb4-11eb-8b9d-947c8757597c.png)
+![login](https://user-images.githubusercontent.com/26766163/114611578-1a4b3d80-9c99-11eb-82b3-7bac2f2d6396.png)
 
 Once you click `LOGIN` this will set a `Cookie` for you that lasts `three days`. When the `Cookie` expires, you will be automatically `Logged Out`.
 
@@ -46,7 +46,7 @@ Once you are logged in, you will be navigated to the `Home Page`.
 # Home
 Now that you are logged in, you are free to explore the app. You can use the `Hamburger Menu` for `navigation`.
 
-![home](https://user-images.githubusercontent.com/26766163/114435531-2ad9b600-9bbc-11eb-9762-ce28df1eba64.png)
+![home](https://user-images.githubusercontent.com/26766163/114612152-aa898280-9c99-11eb-9a4f-9181f7bdbd7f.png)
 
 Click on `CREATE` to create your first `Report`.
 
@@ -60,14 +60,14 @@ Once you click `CREATE`, you will be navigated to the `History Page`.
 # History 
 Here is where all your Reports will be stored.
 
-![history](https://user-images.githubusercontent.com/26766163/114431222-26f76500-9bb7-11eb-89bf-d38c2d72157d.png)
+![history](https://user-images.githubusercontent.com/26766163/114611726-4070dd80-9c99-11eb-9a2d-c164174da5a0.png)
 
 Click `OPEN` to view the full Report on the `Display Page`.
 
 # Display
 Here you can review the Report and make sure the information is correct. If it is not or it is incomplete, click on `EDIT`.
 
-![display](https://user-images.githubusercontent.com/26766163/114431468-6cb42d80-9bb7-11eb-8e2d-7e743acc7e9b.png)
+![display](https://user-images.githubusercontent.com/26766163/114611806-4e266300-9c99-11eb-97b1-422fd644b2bf.png)
 
 # Edit
 Update/Complete the Report and click `EDIT`.
@@ -88,7 +88,7 @@ Click `EXPORT PDF` and save the Report PDF.
 # Delete
 If you no longer require the Report, you can delete it at the `Display Page`.
 
-![delete](https://user-images.githubusercontent.com/26766163/114432489-aa658600-9bb8-11eb-9644-9bfe4dc279a9.png)
+![delete](https://user-images.githubusercontent.com/26766163/114611988-7ada7a80-9c99-11eb-8edb-b78a8a6f441d.png)
 
 Click `DELETE` and confirm it by clicking `OK` on the `pop up box`.
 
@@ -97,7 +97,7 @@ When all your work is done or it is the weekend, and you do not want to wait for
 
 Open the `Hamburger Menu` and click `Logout`. This will expire your Cookie after `one second` and navigate you back to the `Account Page`.
 
-![logout](https://user-images.githubusercontent.com/26766163/114435604-40e77680-9bbc-11eb-8df8-591644890f79.png)
+![logout](https://user-images.githubusercontent.com/26766163/114612265-d3117c80-9c99-11eb-8c0b-823559181303.png)
 
 ***
 
