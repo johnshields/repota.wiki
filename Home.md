@@ -72,7 +72,7 @@ Ensure you have done the following:
 
 * Create the [Database](https://github.com/johnshields/Repota-App/blob/main/database/REPOTA_DB.sql) in a MySQL Console.
 * Edit the [config.ini](https://github.com/johnshields/Repota-App/blob/main/horton/go/config/config.ini) file with your MySQL details.
-* Get an App ID and API key from [Back4App](https://www.back4app.com/database/back4app/car-make-model-dataset) to use their service. (First 10k requests are free).
+* Acquire an App ID and API key from [Back4App](https://www.back4app.com/database/back4app/car-make-model-dataset) to use their service. (First 10k requests are free).
 * Add in your App ID and API key into the `.txt` [config files](https://github.com/johnshields/Repota-App/tree/main/horton/go/config).
 
 ### Open the repository directory in Command-Line and enter:
