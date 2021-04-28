@@ -42,8 +42,6 @@ Repota is designed for automobile technicians to fill out service reports for au
 
 * [Git](https://git-scm.com/downloads)
 * [NPM](https://www.npmjs.com/get-npm)
-* [Angular - 11.0.4](https://angular.io/guide/setup-local)
-* [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * [Golang - 1.15.3](https://golang.org/dl/)
 * [MySQL](https://dev.mysql.com/downloads/shell/)
 
@@ -68,7 +66,7 @@ $ ionic serve
 * Localhost: http://localhost:8100
 ***
 
-<h3><u>Horton Backend</u></h3>
+<h3><u>Horton Back-end</u></h3>
 
 Ensure you have done the following:
 
