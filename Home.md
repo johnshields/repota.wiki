@@ -1,4 +1,4 @@
-<p align="center"><img src="https://i.ibb.co/wBQGdvT/repota-App-logo.png"
+<p align="center"><img src="https://user-images.githubusercontent.com/26766163/117576734-e7049e80-b0de-11eb-9817-e735f94734d6.png"
 alt="Repota Logo" width="200" height="200"/>
 </p>
 
