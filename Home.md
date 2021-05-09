@@ -3,7 +3,7 @@ alt="Repota Logo" width="200" height="200"/>
 </p>
 
 # Repota
-Repota is designed for automobile technicians to fill out service reports for auto dealerships and rental companies. 
+Repota is designed to be a service report application for automobile technicians for auto dealerships and rental companies. With Repota, technicians are free to create, review, edit and delete their reports for services they have performed on automobiles with the option to export them to PDFs.
 
 ***
 # Development Environment 
