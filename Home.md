@@ -14,7 +14,7 @@ Repota is designed to be a service report application for automobile technicians
     * [Ionic - 6.12.0](https://ionicframework.com/docs/v1/guide/installation.html)
 * Horton Backend
     * [Golang - 1.15.3](https://golang.org/dl/)
-* Open API
+* OpenAPI
     * [Swagger Editor](https://editor.swagger.io/)
 * Database
     * [MySQL - 8.0](https://dev.mysql.com/downloads/shell/)
