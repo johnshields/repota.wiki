@@ -5,14 +5,14 @@ Repota is a service report application for automobile technicians at auto dealer
 
 # Setup
 
-### Requirements
+**Requirements**
 * Git
 * NPM
 * Golang
 * MySQL
 * Docker
 
-#### Clone the Project
+**Clone the Project**
 ```bash
 git clone https://github.com/johnshields/repota.git
 ```
